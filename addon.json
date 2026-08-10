@@ -1,0 +1,6 @@
+{
+    "title": "LIDAR Core — 点云采集引擎",
+    "description": "隐形球面LIDAR传感器，采集碰撞几何点云，无渲染，纯数据输出。配合 lidar_server 使用。",
+    "type": "ServerContent",
+    "tags": ["build", "fun"]
+}

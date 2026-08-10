@@ -1,0 +1,11 @@
+# GMod 运行时数据（服务器生成，不入库）
+data/
+garrymod/data/
+
+# 构建产物
+*.gma
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
